@@ -4,7 +4,9 @@
 
 天悦各系列配套工程软件在此发布。各版本并列发布、分别对应不同固件与使用场合，不存在新旧替代关系。下载即用，均为 zip 压缩包，解压后直接运行，不需要安装。
 
-**🏠 图形化下载页：<https://xqcxie.github.io/tianyue/>** ｜ 国内镜像：<https://gitee.com/hearingaid/tianyue>
+**🏠 图形化下载页：<https://xqcxie.github.io/tianyue/>** ｜ 安装包托管：Gitee 发行版
+
+> 维护说明（架构、账号、更新流程、坑位）见 [MAINTAIN.md](MAINTAIN.md)。
 
 在架版本：5 个 ｜ 芯片型号：HA601SC / HA631SC / HA702LC / HA3950 ｜ 安装包总量：297 MB ｜ 页面更新：2026-12-09
 
