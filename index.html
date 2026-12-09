@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>工程软件下载中心 · 南京天悦电子科技有限公司</title>
-<meta name="description" content="南京天悦电子科技有限公司工程软件官方下载中心。天悦B系统、HA702、HA3950 配套上位机工具，下载即用，解压后直接运行。">
+<meta name="description" content="南京天悦电子科技有限公司工程软件官方下载中心。天悦B系统（语音提示新固件版 / 旧固件专业版 / 旧版上位机）、HA702、HA3950 配套上位机工具，按固件版本与使用场合选用。">
 <meta name="theme-color" content="#070b14">
 <style>
   :root{
@@ -61,14 +61,12 @@
   .brand b{font-size:15px;font-weight:650;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .brand span{display:block;font-size:11px;color:var(--dim2);letter-spacing:1.4px;text-transform:uppercase;line-height:1.2}
   nav{display:flex;align-items:center;gap:6px;flex:0 0 auto}
-  nav a{
-    font-size:13.5px;color:var(--dim);padding:8px 12px;border-radius:9px;transition:.18s;white-space:nowrap;
-  }
+  nav a{font-size:13.5px;color:var(--dim);padding:8px 12px;border-radius:9px;transition:.18s;white-space:nowrap}
   nav a:hover{color:var(--txt);background:rgba(255,255,255,.06)}
   nav a.ext{color:var(--txt);border:1px solid var(--line);background:rgba(255,255,255,.04)}
 
   /* ---------- hero ---------- */
-  .hero{padding:82px 0 54px;text-align:center}
+  .hero{padding:78px 0 52px;text-align:center}
   .pill{
     display:inline-flex;align-items:center;gap:7px;
     font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--dim);
@@ -86,9 +84,9 @@
     background:linear-gradient(120deg,#7aa2ff 0%,#a78bfa 55%,#7aa2ff 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
-  .sub{margin:0 auto;max-width:620px;font-size:16.5px;color:var(--dim);line-height:1.75}
-  .stats{display:flex;justify-content:center;gap:0;margin-top:44px;flex-wrap:wrap}
-  .stat{padding:0 30px;border-left:1px solid var(--line)}
+  .sub{margin:0 auto;max-width:640px;font-size:16.5px;color:var(--dim);line-height:1.75}
+  .stats{display:flex;justify-content:center;margin-top:42px;flex-wrap:wrap}
+  .stat{padding:0 26px;border-left:1px solid var(--line)}
   .stat:first-child{border-left:0}
   .stat b{display:block;font-size:23px;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
   .stat .unit{font-size:12.5px;color:var(--dim);font-weight:500;letter-spacing:0}
@@ -96,16 +94,20 @@
 
   /* ---------- section ---------- */
   section{padding:26px 0}
-  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 24px}
+  .sec-head{margin:0 0 22px}
   .sec-head h2{margin:0;font-size:20px;font-weight:650;letter-spacing:-.01em}
   .sec-head p{margin:5px 0 0;font-size:13px;color:var(--dim2)}
-  .sec-head .tip{font-size:12.5px;color:var(--dim2);white-space:nowrap}
+  .sec-row{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .legend{display:flex;gap:16px;font-size:12px;color:var(--dim2);flex-wrap:wrap}
+  .legend i{display:inline-block;width:7px;height:7px;border-radius:2px;margin-right:6px;font-style:normal;vertical-align:middle}
 
   /* ---------- product cards ---------- */
-  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .grid{display:grid;gap:18px}
+  .grid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pcard{
     position:relative;background:var(--card);border:1px solid var(--line);
-    border-radius:var(--radius);padding:24px 24px 22px;
+    border-radius:var(--radius);padding:24px 22px 22px;
     transition:transform .25s ease,background .25s,border-color .25s,box-shadow .25s;
     display:flex;flex-direction:column;
   }
@@ -115,21 +117,30 @@
   }
   .pcard:hover{transform:translateY(-4px);background:var(--card-hi);border-color:rgba(91,140,255,.34);box-shadow:0 22px 46px -22px rgba(0,0,0,.95)}
   .pcard:hover::before{opacity:1}
-  .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
   .chip{
-    font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:#9db4e8;
+    font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:#9db4e8;
     background:rgba(91,140,255,.12);border:1px solid rgba(91,140,255,.25);
-    padding:3px 9px;border-radius:6px;
+    padding:3px 8px;border-radius:6px;white-space:nowrap;
   }
-  .new{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--ok);letter-spacing:.4px}
-  .new i{width:5px;height:5px;border-radius:50%;background:var(--ok);font-style:normal}
-  .pcard h3{margin:0 0 8px;font-size:20px;font-weight:650;letter-spacing:-.01em;line-height:1.35}
-  .pcard .desc{margin:0;font-size:13.5px;color:var(--dim);min-height:44px}
-  .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0 20px;padding-top:18px;border-top:1px solid var(--line)}
+  .chip.violet{color:#c4b5fd;background:rgba(139,92,246,.12);border-color:rgba(139,92,246,.28)}
+  .flag{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--ok);white-space:nowrap}
+  .flag i{width:5px;height:5px;border-radius:50%;background:var(--ok);font-style:normal}
+  .flag.old{color:#8b98b4}
+  .flag.old i{background:#8b98b4}
+  .pcard h3{margin:0 0 6px;font-size:19px;font-weight:650;letter-spacing:-.01em;line-height:1.35}
+  .ver-line{font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace;font-size:13px;color:#9db4e8;margin-bottom:12px}
+  .pcard .desc{margin:0;font-size:13.5px;color:var(--dim);min-height:50px}
+  .scene{
+    margin:16px 0 0;padding:10px 12px;border-radius:9px;
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);
+    font-size:12.5px;color:#a9b6d0;line-height:1.55;
+  }
+  .scene b{color:#dfe7f7;font-weight:600}
+  .meta{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0 18px;padding-top:16px;border-top:1px solid var(--line)}
   .meta div{min-width:0}
-  .meta dt{font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--dim2);margin:0 0 3px}
-  .meta dd{margin:0;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .meta dd.mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace;font-size:13.5px}
+  .meta dt{font-size:10px;letter-spacing:1.1px;text-transform:uppercase;color:var(--dim2);margin:0 0 3px}
+  .meta dd{margin:0;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .btn{
     display:flex;align-items:center;justify-content:center;gap:8px;height:46px;
     border-radius:12px;font-size:14px;font-weight:600;letter-spacing:.2px;
@@ -143,20 +154,17 @@
   .btn.ghost{background:rgba(255,255,255,.07);border:1px solid var(--line);font-weight:500}
   .btn.ghost:hover{background:rgba(255,255,255,.11);box-shadow:none}
 
-  /* ---------- history ---------- */
+  /* ---------- matrix table ---------- */
   .hist{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
   .hrow{
-    display:grid;grid-template-columns:1.6fr .9fr .8fr .9fr .7fr;
-    gap:14px;align-items:center;padding:15px 24px;border-top:1px solid rgba(255,255,255,.05);
+    display:grid;grid-template-columns:1.1fr 1.4fr 1.7fr;
+    gap:14px;align-items:center;padding:16px 24px;border-top:1px solid rgba(255,255,255,.05);
     font-size:13.5px;
   }
   .hrow:first-child{border-top:0;background:rgba(255,255,255,.025);font-size:11px;letter-spacing:1.1px;text-transform:uppercase;color:var(--dim2);padding:11px 24px}
-  .hrow .nm{color:var(--txt);font-weight:550}
-  .hrow .nm small{display:block;font-size:11.5px;color:var(--dim2);font-weight:400;letter-spacing:0}
   .hrow .v{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#9db4e8;font-size:13px}
-  .hrow .sz,.hrow .dt{color:var(--dim)}
-  .hrow a.dl{color:#8fb2ff;font-size:13px;justify-self:start;padding:5px 12px;border:1px solid rgba(91,140,255,.28);border-radius:8px;background:rgba(91,140,255,.08);transition:.18s;white-space:nowrap}
-  .hrow a.dl:hover{background:rgba(91,140,255,.18);color:#cfe0ff}
+  .hrow .fw{color:var(--txt)}
+  .hrow .sc{color:var(--dim)}
 
   /* ---------- tips ---------- */
   .tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -166,7 +174,7 @@
   .tip-card .num{font-size:11px;color:#6f83ab;letter-spacing:1.4px;margin-bottom:9px;display:block}
 
   /* ---------- footer ---------- */
-  footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 0 44px}
+  footer{margin-top:52px;border-top:1px solid var(--line);padding:30px 0 44px}
   .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .ft .l{font-size:13px;color:var(--dim)}
   .ft .r{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--dim2)}
@@ -174,14 +182,16 @@
   .ft .r a:hover{color:var(--txt)}
   .copy{margin:16px 0 0;font-size:11.5px;color:#4d5875}
 
-  @media(max-width:900px){
-    .grid{grid-template-columns:1fr}
+  @media(max-width:980px){
+    .grid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:820px){
+    .grid.c3,.grid.c2{grid-template-columns:1fr}
     .tips{grid-template-columns:1fr}
-    .hrow{grid-template-columns:1.4fr .8fr .7fr;font-size:12.5px;padding:14px 16px}
-    .hrow .sz,.hrow .dt{display:none}
-    .hrow a.dl{grid-column:1/-1;justify-self:start;margin-top:2px}
-    .hero{padding:56px 0 34px}
-    .stat{padding:0 20px}
+    .hrow{grid-template-columns:1fr;gap:6px;font-size:13px;padding:14px 16px}
+    .hrow .v{font-size:12.5px}
+    .hero{padding:52px 0 32px}
+    .stat{padding:0 16px}
     .stat b{font-size:19px}
     nav a:not(.ext){display:none}
   }
@@ -206,9 +216,9 @@
       </div>
     </div>
     <nav>
-      <a href="#download">软件下载</a>
-      <a href="#history">历史版本</a>
-      <a href="#usage">使用提示</a>
+      <a href="#b-series">B 系列</a>
+      <a href="#ha-series">HA 系列</a>
+      <a href="#matrix">版本对照</a>
       <a class="ext" href="https://gitee.com/hearingaid/tianyue" target="_blank" rel="noopener">Gitee 镜像 ↗</a>
     </nav>
   </div>
@@ -219,34 +229,35 @@
     <div class="wrap">
       <div class="pill"><span class="dot"></span>Official Release Channel</div>
       <h1>工程软件<em>下载中心</em></h1>
-      <p class="sub">天悦各系列助听器芯片配套上位机工具的统一发布入口。全部为 zip 压缩包，下载解压即用，无需安装。</p>
+      <p class="sub">天悦各系列助听器芯片配套上位机工具的统一发布入口。各版本并列发布、分别对应不同固件与使用场合，不存在新旧替代关系。全部为 zip 压缩包，解压即用。</p>
       <div class="stats">
-        <div class="stat"><b>4</b><span>在架软件</span></div>
-        <div class="stat"><b>5</b><span>版本记录</span></div>
+        <div class="stat"><b>5</b><span>在架版本</span></div>
+        <div class="stat"><b>2</b><span>芯片系列</span></div>
         <div class="stat"><b>297<span class="unit"> MB</span></b><span>安装包总量</span></div>
-        <div class="stat"><b style="font-size:19px">2026-12-09</b><span>最近更新</span></div>
+        <div class="stat"><b style="font-size:19px">2026-12-09</b><span>页面更新</span></div>
       </div>
     </div>
   </section>
 
-  <section id="download">
+  <section id="b-series">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-row sec-head">
         <div>
-          <h2>最新版下载</h2>
-          <p>点击直接下载压缩包，不跳转、不注册</p>
+          <h2>天悦 B 系列上位机</h2>
+          <p>三套上位机分别对应语音提示新固件、旧固件专业版与旧版本，按手头固件选型</p>
         </div>
-        <div class="tip">更新说明见压缩包内文档</div>
+        <div class="legend"><span><i style="background:#5b8cff"></i>按固件版本区分</span></div>
       </div>
 
-      <div class="grid">
+      <div class="grid c3">
 
         <article class="pcard">
-          <div class="card-top"><span class="chip">B SYSTEM</span><span class="new"><i></i>最新版</span></div>
+          <div class="card-top"><span class="chip">B SYSTEM</span><span class="flag"><i></i>新固件专用</span></div>
           <h3>天悦B系统工程软件</h3>
-          <p class="desc">B 系列助听器芯片的配置、调试与量产工具，覆盖参数下发、性能验证与批量作业。</p>
+          <div class="ver-line">v0.9.3.7</div>
+          <p class="desc">语音提示新版固件的专用上位机，配套带语音提示功能的新固件使用。</p>
+          <div class="scene"><b>适用：</b>语音提示新版固件</div>
           <dl class="meta">
-            <div><dt>版本</dt><dd class="mono">v0.9.3.7</dd></div>
             <div><dt>大小</dt><dd>65.3 MB</dd></div>
             <div><dt>发布</dt><dd>2026-08-12</dd></div>
           </dl>
@@ -257,41 +268,28 @@
         </article>
 
         <article class="pcard">
-          <div class="card-top"><span class="chip">HA702</span><span class="new"><i></i>最新版</span></div>
-          <h3>HA702 工程软件</h3>
-          <p class="desc">HA702 芯片的配置与调试工具，支持寄存器读写、曲线查看与批量烧录。</p>
+          <div class="card-top"><span class="chip">B SYSTEM</span><span class="flag old"><i></i>旧固件</span></div>
+          <h3>天悦B系统工程软件</h3>
+          <div class="ver-line">v0.9.1.3</div>
+          <p class="desc">旧固件的专业版上位机，用于旧固件项目的完整调试与验证。</p>
+          <div class="scene"><b>适用：</b>旧固件 · 专业版调试</div>
           <dl class="meta">
-            <div><dt>版本</dt><dd class="mono">v0.0.7.8</dd></div>
-            <div><dt>大小</dt><dd>82.3 MB</dd></div>
-            <div><dt>发布</dt><dd>2026-07-15</dd></div>
+            <div><dt>大小</dt><dd>63.9 MB</dd></div>
+            <div><dt>发布</dt><dd>2025-02-26</dd></div>
           </dl>
-          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ha702-0.0.7.8/ha702-0.0.7.8.zip">
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-0.9.1.3/ty-bsystem-0.9.1.3.zip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
             下载安装包
           </a>
         </article>
 
         <article class="pcard">
-          <div class="card-top"><span class="chip">HA3950</span><span class="new"><i></i>最新版</span></div>
-          <h3>HA3950 工程软件</h3>
-          <p class="desc">HA3950 芯片的配置与调试工具，含参数配置、测试与结果导出。</p>
-          <dl class="meta">
-            <div><dt>版本</dt><dd class="mono">v0.0.4.4</dd></div>
-            <div><dt>大小</dt><dd>21.7 MB</dd></div>
-            <div><dt>发布</dt><dd>2026-06-11</dd></div>
-          </dl>
-          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ha3950-0.0.4.4/ha3950-0.0.4.4.zip">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-            下载安装包
-          </a>
-        </article>
-
-        <article class="pcard">
-          <div class="card-top"><span class="chip">B SYSTEM · CLIENT</span><span class="new" style="color:#8b98b4"><i style="background:#8b98b4;box-shadow:none"></i>客户版</span></div>
+          <div class="card-top"><span class="chip violet">B SYSTEM · CLIENT</span><span class="flag old"><i></i>旧版上位机</span></div>
           <h3>天悦B系统工程软件 · 客户版</h3>
-          <p class="desc">面向终端客户的精简版本，保留核心调试与配置功能，更新节奏较慢。</p>
+          <div class="ver-line">v1.0.0.4</div>
+          <p class="desc">旧版本上位机，提供给终端客户的精简版本，保留核心调试与配置功能。</p>
+          <div class="scene"><b>适用：</b>旧版本上位机 · 客户长期使用</div>
           <dl class="meta">
-            <div><dt>版本</dt><dd class="mono">v1.0.0.4</dd></div>
             <div><dt>大小</dt><dd>63.9 MB</dd></div>
             <div><dt>发布</dt><dd>2023-11-02</dd></div>
           </dl>
@@ -305,31 +303,78 @@
     </div>
   </section>
 
-  <section id="history">
+  <section id="ha-series">
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <h2>历史版本</h2>
-          <p>用于版本回退与旧项目复现</p>
+          <h2>HA 系列上位机</h2>
+          <p>按芯片型号一一对应，选错型号无法连接设备</p>
+        </div>
+      </div>
+      <div class="grid c2">
+
+        <article class="pcard">
+          <div class="card-top"><span class="chip">HA702</span><span class="flag"><i></i>在用版本</span></div>
+          <h3>HA702 工程软件</h3>
+          <div class="ver-line">v0.0.7.8</div>
+          <p class="desc">HA702 芯片的配置与调试工具，支持寄存器读写、曲线查看与批量烧录。</p>
+          <div class="scene"><b>适用：</b>HA702 芯片项目</div>
+          <dl class="meta">
+            <div><dt>大小</dt><dd>82.3 MB</dd></div>
+            <div><dt>发布</dt><dd>2026-07-15</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ha702-0.0.7.8/ha702-0.0.7.8.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            下载安装包
+          </a>
+        </article>
+
+        <article class="pcard">
+          <div class="card-top"><span class="chip">HA3950</span><span class="flag"><i></i>在用版本</span></div>
+          <h3>HA3950 工程软件</h3>
+          <div class="ver-line">v0.0.4.4</div>
+          <p class="desc">HA3950 芯片的配置与调试工具，含参数配置、测试与结果导出。</p>
+          <div class="scene"><b>适用：</b>HA3950 芯片项目</div>
+          <dl class="meta">
+            <div><dt>大小</dt><dd>21.7 MB</dd></div>
+            <div><dt>发布</dt><dd>2026-06-11</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ha3950-0.0.4.4/ha3950-0.0.4.4.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            下载安装包
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="matrix">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>B 系列版本对照</h2>
+          <p>三套上位机不互相替代，请按手头的固件版本选择</p>
         </div>
       </div>
       <div class="hist">
         <div class="hrow">
-          <div>软件</div><div>版本</div><div>大小</div><div>发布日期</div><div>下载</div>
+          <div>上位机版本</div><div>对应固件</div><div>使用场合</div>
         </div>
         <div class="hrow">
-          <div class="nm">天悦B系统工程软件<small>B 系列 · 稳定分支</small></div>
+          <div class="v">v0.9.3.7</div>
+          <div class="fw">语音提示新版固件</div>
+          <div class="sc">新固件项目，需要语音提示功能时使用</div>
+        </div>
+        <div class="hrow">
           <div class="v">v0.9.1.3</div>
-          <div class="sz">63.9 MB</div>
-          <div class="dt">2025-02-26</div>
-          <a class="dl" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-0.9.1.3/ty-bsystem-0.9.1.3.zip">下载</a>
+          <div class="fw">旧固件</div>
+          <div class="sc">旧固件的专业版调试与验证</div>
         </div>
         <div class="hrow">
-          <div class="nm">天悦B系统工程软件 · 客户版<small>客户长期使用版本</small></div>
-          <div class="v">v1.0.0.4</div>
-          <div class="sz">63.9 MB</div>
-          <div class="dt">2023-11-02</div>
-          <a class="dl" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-client-1.0.0.4/ty-bsystem-client-1.0.0.4.zip">下载</a>
+          <div class="v">v1.0.0.4（客户版）</div>
+          <div class="fw">旧版本</div>
+          <div class="sc">旧版本上位机，供客户长期使用</div>
         </div>
       </div>
     </div>
@@ -356,8 +401,8 @@
         </div>
         <div class="tip-card">
           <span class="num">03</span>
-          <b>获取最新版</b>
-          <p>本页始终提供各软件的最新版本。如遇问题，请注明软件名称与版本号再联系对接工程师。</p>
+          <b>按固件选版本</b>
+          <p>同一芯片可能有多个上位机版本，请确认手头固件版本后再下载，不要跨版本混用。</p>
         </div>
       </div>
     </div>
