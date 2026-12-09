@@ -182,6 +182,11 @@
   .ft .r a:hover{color:var(--txt)}
   .copy{margin:16px 0 0;font-size:11.5px;color:#4d5875}
 
+  /* ---------- datasheet rows ---------- */
+  .hrow.doc{grid-template-columns:1.1fr 1.5fr .8fr auto}
+  .hrow.doc .sz{color:var(--dim)}
+  a.dl{justify-self:start;color:#8fb2ff;font-size:13px;padding:5px 12px;border:1px solid rgba(91,140,255,.28);border-radius:8px;background:rgba(91,140,255,.08);transition:.18s;white-space:nowrap}
+  a.dl:hover{background:rgba(91,140,255,.18);color:#cfe0ff}
   @media(max-width:980px){
     .grid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
@@ -218,6 +223,7 @@
     <nav>
       <a href="#b-series">601/631 系列</a>
       <a href="#ha-series">702/3950 系列</a>
+      <a href="#datasheets">芯片手册</a>
       <a href="#matrix">版本对照</a>
     </nav>
   </div>
@@ -348,6 +354,45 @@
     </div>
   </section>
 
+  <section id="datasheets">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>芯片数据手册</h2>
+          <p>HA601SC / HA631SC / HA702LC / HA3950 官方数据手册，PDF 格式，点击直接下载</p>
+        </div>
+      </div>
+      <div class="hist">
+        <div class="hrow doc">
+          <div>芯片型号</div><div>文档</div><div>大小</div><div>下载</div>
+        </div>
+        <div class="hrow doc">
+          <div class="v">HA601SC</div>
+          <div class="fw">数据手册 v1.2</div>
+          <div class="sz">1.42 MB</div>
+          <a class="dl" href="https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA601SC_Datasheet-v1.2.pdf" target="_blank" rel="noopener">下载 PDF</a>
+        </div>
+        <div class="hrow doc">
+          <div class="v">HA631SC</div>
+          <div class="fw">数据手册</div>
+          <div class="sz">1.85 MB</div>
+          <a class="dl" href="https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA631SC_Datasheet.pdf" target="_blank" rel="noopener">下载 PDF</a>
+        </div>
+        <div class="hrow doc">
+          <div class="v">HA702LC</div>
+          <div class="fw">数据手册 V1.1</div>
+          <div class="sz">1.46 MB</div>
+          <a class="dl" href="https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA702LC_Datasheet-V1.1.pdf" target="_blank" rel="noopener">下载 PDF</a>
+        </div>
+        <div class="hrow doc">
+          <div class="v">HA3950</div>
+          <div class="fw">数据手册</div>
+          <div class="sz">0.73 MB</div>
+          <a class="dl" href="https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA3950_Datasheet.pdf" target="_blank" rel="noopener">下载 PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
   <section id="matrix">
     <div class="wrap">
       <div class="sec-head">
