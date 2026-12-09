@@ -20,6 +20,14 @@
 
 点击直接下载压缩包，不跳转、不注册。
 
+## 📄 芯片数据手册
+
+| 芯片型号 | 文档 | 大小 | 下载 |
+| --- | --- | --- | --- |
+| HA601SC | 数据手册 v1.2 | 1.42 MB | [下载 PDF](https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA601SC_Datasheet-v1.2.pdf) |
+| HA631SC | 数据手册 | 1.85 MB | [下载 PDF](https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA631SC_Datasheet.pdf) |
+| HA702LC | 数据手册 V1.1 | 1.46 MB | [下载 PDF](https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA702LC_Datasheet-V1.1.pdf) |
+| HA3950 | 数据手册 | 0.73 MB | [下载 PDF](https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA3950_Datasheet.pdf) |
 ## B 系列版本对照
 
 三套上位机均为 HA601SC 芯片配套，不互相替代，请按手头的固件版本选择。
