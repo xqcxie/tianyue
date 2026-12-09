@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工程软件下载中心 · 南京天悦电子科技有限公司</title>
+<meta name="description" content="南京天悦电子科技有限公司工程软件官方下载中心。天悦B系统、HA702、HA3950 配套上位机工具，下载即用，解压后直接运行。">
+<meta name="theme-color" content="#070b14">
+<style>
+  :root{
+    --bg:#070b14;
+    --card:rgba(255,255,255,.035);
+    --card-hi:rgba(255,255,255,.062);
+    --line:rgba(255,255,255,.085);
+    --txt:#e9eefb;
+    --dim:#8b98b4;
+    --dim2:#616f8c;
+    --accent:#5b8cff;
+    --accent2:#8b5cf6;
+    --ok:#3ddc97;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--txt);
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+  }
+  body::before{
+    content:"";position:fixed;left:-10%;right:-10%;top:-30%;height:900px;z-index:-2;
+    background:
+      radial-gradient(620px 320px at 18% 0%,rgba(91,140,255,.22),transparent 70%),
+      radial-gradient(720px 340px at 82% 8%,rgba(139,92,246,.18),transparent 72%);
+    pointer-events:none;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                      linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:72px 72px;
+    mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 65%);
+    -webkit-mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 65%);
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    border-bottom:1px solid var(--line);
+    background:rgba(7,11,20,.72);
+    backdrop-filter:saturate(160%) blur(14px);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);
+  }
+  .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+  .brand{display:flex;align-items:center;gap:11px;min-width:0}
+  .brand svg{width:34px;height:34px;flex:0 0 auto}
+  .brand b{font-size:15px;font-weight:650;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand span{display:block;font-size:11px;color:var(--dim2);letter-spacing:1.4px;text-transform:uppercase;line-height:1.2}
+  nav{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+  nav a{
+    font-size:13.5px;color:var(--dim);padding:8px 12px;border-radius:9px;transition:.18s;white-space:nowrap;
+  }
+  nav a:hover{color:var(--txt);background:rgba(255,255,255,.06)}
+  nav a.ext{color:var(--txt);border:1px solid var(--line);background:rgba(255,255,255,.04)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:82px 0 54px;text-align:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--dim);
+    border:1px solid var(--line);background:rgba(255,255,255,.035);
+    padding:6px 13px;border-radius:999px;margin-bottom:26px;
+  }
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(61,220,151,.15)}
+  h1{
+    margin:0 0 18px;
+    font-size:clamp(32px,4.6vw,54px);
+    font-weight:700;letter-spacing:-.025em;line-height:1.15;
+  }
+  h1 em{
+    font-style:normal;
+    background:linear-gradient(120deg,#7aa2ff 0%,#a78bfa 55%,#7aa2ff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{margin:0 auto;max-width:620px;font-size:16.5px;color:var(--dim);line-height:1.75}
+  .stats{display:flex;justify-content:center;gap:0;margin-top:44px;flex-wrap:wrap}
+  .stat{padding:0 30px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0}
+  .stat b{display:block;font-size:23px;font-weight:650;letter-spacing:-.01em;white-space:nowrap}
+  .stat .unit{font-size:12.5px;color:var(--dim);font-weight:500;letter-spacing:0}
+  .stat span{display:block;font-size:11.5px;color:var(--dim2);letter-spacing:1.2px;text-transform:uppercase;margin-top:2px}
+
+  /* ---------- section ---------- */
+  section{padding:26px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 24px}
+  .sec-head h2{margin:0;font-size:20px;font-weight:650;letter-spacing:-.01em}
+  .sec-head p{margin:5px 0 0;font-size:13px;color:var(--dim2)}
+  .sec-head .tip{font-size:12.5px;color:var(--dim2);white-space:nowrap}
+
+  /* ---------- product cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .pcard{
+    position:relative;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:24px 24px 22px;
+    transition:transform .25s ease,background .25s,border-color .25s,box-shadow .25s;
+    display:flex;flex-direction:column;
+  }
+  .pcard::before{
+    content:"";position:absolute;left:22px;right:22px;top:0;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(122,162,255,.55),transparent);opacity:0;transition:.25s;
+  }
+  .pcard:hover{transform:translateY(-4px);background:var(--card-hi);border-color:rgba(91,140,255,.34);box-shadow:0 22px 46px -22px rgba(0,0,0,.95)}
+  .pcard:hover::before{opacity:1}
+  .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .chip{
+    font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:#9db4e8;
+    background:rgba(91,140,255,.12);border:1px solid rgba(91,140,255,.25);
+    padding:3px 9px;border-radius:6px;
+  }
+  .new{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--ok);letter-spacing:.4px}
+  .new i{width:5px;height:5px;border-radius:50%;background:var(--ok);font-style:normal}
+  .pcard h3{margin:0 0 8px;font-size:20px;font-weight:650;letter-spacing:-.01em;line-height:1.35}
+  .pcard .desc{margin:0;font-size:13.5px;color:var(--dim);min-height:44px}
+  .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0 20px;padding-top:18px;border-top:1px solid var(--line)}
+  .meta div{min-width:0}
+  .meta dt{font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--dim2);margin:0 0 3px}
+  .meta dd{margin:0;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .meta dd.mono{font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace;font-size:13.5px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;height:46px;
+    border-radius:12px;font-size:14px;font-weight:600;letter-spacing:.2px;
+    background:linear-gradient(135deg,#5b8cff,#8b5cf6);color:#fff;
+    transition:filter .2s,box-shadow .2s,transform .2s;
+    margin-top:auto;
+  }
+  .btn:hover{filter:brightness(1.1);box-shadow:0 12px 26px -12px rgba(91,140,255,.9)}
+  .btn:active{transform:scale(.985)}
+  .btn svg{width:16px;height:16px;opacity:.95}
+  .btn.ghost{background:rgba(255,255,255,.07);border:1px solid var(--line);font-weight:500}
+  .btn.ghost:hover{background:rgba(255,255,255,.11);box-shadow:none}
+
+  /* ---------- history ---------- */
+  .hist{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .hrow{
+    display:grid;grid-template-columns:1.6fr .9fr .8fr .9fr .7fr;
+    gap:14px;align-items:center;padding:15px 24px;border-top:1px solid rgba(255,255,255,.05);
+    font-size:13.5px;
+  }
+  .hrow:first-child{border-top:0;background:rgba(255,255,255,.025);font-size:11px;letter-spacing:1.1px;text-transform:uppercase;color:var(--dim2);padding:11px 24px}
+  .hrow .nm{color:var(--txt);font-weight:550}
+  .hrow .nm small{display:block;font-size:11.5px;color:var(--dim2);font-weight:400;letter-spacing:0}
+  .hrow .v{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#9db4e8;font-size:13px}
+  .hrow .sz,.hrow .dt{color:var(--dim)}
+  .hrow a.dl{color:#8fb2ff;font-size:13px;justify-self:start;padding:5px 12px;border:1px solid rgba(91,140,255,.28);border-radius:8px;background:rgba(91,140,255,.08);transition:.18s;white-space:nowrap}
+  .hrow a.dl:hover{background:rgba(91,140,255,.18);color:#cfe0ff}
+
+  /* ---------- tips ---------- */
+  .tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .tip-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px}
+  .tip-card b{display:block;font-size:14px;font-weight:600;margin-bottom:7px}
+  .tip-card p{margin:0;font-size:13px;color:var(--dim);line-height:1.7}
+  .tip-card .num{font-size:11px;color:#6f83ab;letter-spacing:1.4px;margin-bottom:9px;display:block}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 0 44px}
+  .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .ft .l{font-size:13px;color:var(--dim)}
+  .ft .r{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--dim2)}
+  .ft .r a{color:var(--dim2)}
+  .ft .r a:hover{color:var(--txt)}
+  .copy{margin:16px 0 0;font-size:11.5px;color:#4d5875}
+
+  @media(max-width:900px){
+    .grid{grid-template-columns:1fr}
+    .tips{grid-template-columns:1fr}
+    .hrow{grid-template-columns:1.4fr .8fr .7fr;font-size:12.5px;padding:14px 16px}
+    .hrow .sz,.hrow .dt{display:none}
+    .hrow a.dl{grid-column:1/-1;justify-self:start;margin-top:2px}
+    .hero{padding:56px 0 34px}
+    .stat{padding:0 20px}
+    .stat b{font-size:19px}
+    nav a:not(.ext){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" stroke="rgba(122,162,255,.35)" stroke-width="1.6"/>
+        <circle cx="24" cy="24" r="14" stroke="rgba(139,92,246,.45)" stroke-width="1.4"/>
+        <path d="M11 24h4l3-9 4 18 3-13 3 9h4" stroke="url(#g)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <defs><linearGradient id="g" x1="10" y1="24" x2="38" y2="24">
+          <stop offset="0" stop-color="#7aa2ff"/><stop offset="1" stop-color="#a78bfa"/>
+        </linearGradient></defs>
+      </svg>
+      <div>
+        <b>南京天悦电子科技有限公司</b>
+        <span>ENGINEERING SOFTWARE</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#download">软件下载</a>
+      <a href="#history">历史版本</a>
+      <a href="#usage">使用提示</a>
+      <a class="ext" href="https://gitee.com/hearingaid/tianyue" target="_blank" rel="noopener">Gitee 镜像 ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="pill"><span class="dot"></span>Official Release Channel</div>
+      <h1>工程软件<em>下载中心</em></h1>
+      <p class="sub">天悦各系列助听器芯片配套上位机工具的统一发布入口。全部为 zip 压缩包，下载解压即用，无需安装。</p>
+      <div class="stats">
+        <div class="stat"><b>4</b><span>在架软件</span></div>
+        <div class="stat"><b>5</b><span>版本记录</span></div>
+        <div class="stat"><b>297<span class="unit"> MB</span></b><span>安装包总量</span></div>
+        <div class="stat"><b style="font-size:19px">2026-12-09</b><span>最近更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>最新版下载</h2>
+          <p>点击直接下载压缩包，不跳转、不注册</p>
+        </div>
+        <div class="tip">更新说明见压缩包内文档</div>
+      </div>
+
+      <div class="grid">
+
+        <article class="pcard">
+          <div class="card-top"><span class="chip">B SYSTEM</span><span class="new"><i></i>最新版</span></div>
+          <h3>天悦B系统工程软件</h3>
+          <p class="desc">B 系列助听器芯片的配置、调试与量产工具，覆盖参数下发、性能验证与批量作业。</p>
+          <dl class="meta">
+            <div><dt>版本</dt><dd class="mono">v0.9.3.7</dd></div>
+            <div><dt>大小</dt><dd>65.3 MB</dd></div>
+            <div><dt>发布</dt><dd>2026-08-12</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-0.9.3.7/ty-bsystem-0.9.3.7.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            下载安装包
+          </a>
+        </article>
+
+        <article class="pcard">
+          <div class="card-top"><span class="chip">HA702</span><span class="new"><i></i>最新版</span></div>
+          <h3>HA702 工程软件</h3>
+          <p class="desc">HA702 芯片的配置与调试工具，支持寄存器读写、曲线查看与批量烧录。</p>
+          <dl class="meta">
+            <div><dt>版本</dt><dd class="mono">v0.0.7.8</dd></div>
+            <div><dt>大小</dt><dd>82.3 MB</dd></div>
+            <div><dt>发布</dt><dd>2026-07-15</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ha702-0.0.7.8/ha702-0.0.7.8.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            下载安装包
+          </a>
+        </article>
+
+        <article class="pcard">
+          <div class="card-top"><span class="chip">HA3950</span><span class="new"><i></i>最新版</span></div>
+          <h3>HA3950 工程软件</h3>
+          <p class="desc">HA3950 芯片的配置与调试工具，含参数配置、测试与结果导出。</p>
+          <dl class="meta">
+            <div><dt>版本</dt><dd class="mono">v0.0.4.4</dd></div>
+            <div><dt>大小</dt><dd>21.7 MB</dd></div>
+            <div><dt>发布</dt><dd>2026-06-11</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ha3950-0.0.4.4/ha3950-0.0.4.4.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            下载安装包
+          </a>
+        </article>
+
+        <article class="pcard">
+          <div class="card-top"><span class="chip">B SYSTEM · CLIENT</span><span class="new" style="color:#8b98b4"><i style="background:#8b98b4;box-shadow:none"></i>客户版</span></div>
+          <h3>天悦B系统工程软件 · 客户版</h3>
+          <p class="desc">面向终端客户的精简版本，保留核心调试与配置功能，更新节奏较慢。</p>
+          <dl class="meta">
+            <div><dt>版本</dt><dd class="mono">v1.0.0.4</dd></div>
+            <div><dt>大小</dt><dd>63.9 MB</dd></div>
+            <div><dt>发布</dt><dd>2023-11-02</dd></div>
+          </dl>
+          <a class="btn" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-client-1.0.0.4/ty-bsystem-client-1.0.0.4.zip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            下载安装包
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>历史版本</h2>
+          <p>用于版本回退与旧项目复现</p>
+        </div>
+      </div>
+      <div class="hist">
+        <div class="hrow">
+          <div>软件</div><div>版本</div><div>大小</div><div>发布日期</div><div>下载</div>
+        </div>
+        <div class="hrow">
+          <div class="nm">天悦B系统工程软件<small>B 系列 · 稳定分支</small></div>
+          <div class="v">v0.9.1.3</div>
+          <div class="sz">63.9 MB</div>
+          <div class="dt">2025-02-26</div>
+          <a class="dl" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-0.9.1.3/ty-bsystem-0.9.1.3.zip">下载</a>
+        </div>
+        <div class="hrow">
+          <div class="nm">天悦B系统工程软件 · 客户版<small>客户长期使用版本</small></div>
+          <div class="v">v1.0.0.4</div>
+          <div class="sz">63.9 MB</div>
+          <div class="dt">2023-11-02</div>
+          <a class="dl" href="https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-client-1.0.0.4/ty-bsystem-client-1.0.0.4.zip">下载</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="usage">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>使用提示</h2>
+          <p>首次使用前请阅读</p>
+        </div>
+      </div>
+      <div class="tips">
+        <div class="tip-card">
+          <span class="num">01</span>
+          <b>解压即用</b>
+          <p>下载得到 zip 压缩包，解压后直接运行主程序，不需要安装步骤，也不写注册表。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">02</span>
+          <b>先装驱动</b>
+          <p>运行前请确认已安装对应的芯片驱动与烧录器驱动，否则软件可能识别不到设备。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">03</span>
+          <b>获取最新版</b>
+          <p>本页始终提供各软件的最新版本。如遇问题，请注明软件名称与版本号再联系对接工程师。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="pcard" style="flex-direction:row;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 26px">
+        <div>
+          <b style="font-size:15px">国内访问较慢？</b>
+          <p style="margin:4px 0 0;font-size:13px;color:var(--dim)">本站部署在 GitHub，海外访问速度快；国内客户可使用 Gitee 镜像站下载同一批安装包。</p>
+        </div>
+        <a class="btn ghost" style="width:auto;padding:0 22px" href="https://gitee.com/hearingaid/tianyue" target="_blank" rel="noopener">打开 Gitee 镜像 ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div class="l">南京天悦电子科技有限公司 · 助听器芯片 / 算法 / 上位机工具</div>
+      <div class="r">
+        <a href="https://github.com/xqcxie/tianyue" target="_blank" rel="noopener">GitHub 仓库</a>
+        <span>·</span>
+        <a href="https://gitee.com/hearingaid/tianyue" target="_blank" rel="noopener">Gitee 镜像</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 南京天悦电子科技有限公司 · 本页仅用于公司自有软件的官方分发</div>
+  </div>
+</footer>
+
+</body>
+</html>
