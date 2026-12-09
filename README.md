@@ -6,15 +6,15 @@
 
 **🏠 图形化下载页：<https://xqcxie.github.io/tianyue/>** ｜ 国内镜像：<https://gitee.com/hearingaid/tianyue>
 
-在架版本：5 个 ｜ 芯片型号：HA601SC / HA702LC / HA3950 ｜ 安装包总量：297 MB ｜ 页面更新：2026-12-09
+在架版本：5 个 ｜ 芯片型号：HA601SC / HA631SC / HA702LC / HA3950 ｜ 安装包总量：297 MB ｜ 页面更新：2026-12-09
 
 ## 📥 下载
 
 | 软件 | 上位机版本 | 适用场合 | 大小 | 发布 | 下载 |
 | --- | --- | --- | --- | --- | --- |
-| 天悦B系统工程软件（HA601SC） | v0.9.3.7 | 语音提示新版固件专用 | 65.3 MB | 2026-08-12 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-0.9.3.7/setup.zip) |
-| 天悦B系统工程软件（HA601SC） | v0.9.1.3 | 旧固件 · 专业版上位机 | 63.9 MB | 2025-02-26 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-0.9.1.3/setup.zip) |
-| 天悦B系统工程软件 · 客户版（HA601SC） | v1.0.0.4 | 旧版本上位机 · 客户长期使用 | 63.9 MB | 2023-11-02 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-client-1.0.0.4/setup.zip) |
+| 天悦B系统工程软件（HA601SC / HA631SC） | v0.9.3.7 | 语音提示新版固件专用 | 65.3 MB | 2026-08-12 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-0.9.3.7/setup.zip) |
+| 天悦B系统工程软件（HA601SC / HA631SC） | v0.9.1.3 | 旧固件 · 专业版上位机 | 63.9 MB | 2025-02-26 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-0.9.1.3/setup.zip) |
+| 天悦B系统工程软件 · 客户版（HA601SC / HA631SC） | v1.0.0.4 | 旧版本上位机 · 客户长期使用 | 63.9 MB | 2023-11-02 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-client-1.0.0.4/setup.zip) |
 | HA702 工程软件（HA702LC） | v0.0.7.8 | HA702LC 芯片项目 | 82.3 MB | 2026-07-15 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ha702-0.0.7.8/setup.zip) |
 | HA3950 工程软件（HA3950） | v0.0.4.4 | HA3950 芯片项目 | 21.7 MB | 2026-06-11 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ha3950-0.0.4.4/setup.zip) |
 
@@ -30,7 +30,7 @@
 | HA3950 | 数据手册 | 0.73 MB | [下载 PDF](https://gitee.com/hearingaid/tianyue/releases/download/datasheets-v1/HA3950_Datasheet.pdf) |
 ## B 系列版本对照
 
-三套上位机均为 HA601SC 芯片配套，不互相替代，请按手头的固件版本选择。
+三套上位机同时支持 HA601SC / HA631SC 两款芯片，不互相替代，请按手头的固件版本选择。
 
 | 上位机版本 | 对应固件 | 使用场合 |
 | --- | --- | --- |
