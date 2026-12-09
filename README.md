@@ -12,11 +12,11 @@
 
 | 软件 | 上位机版本 | 适用场合 | 大小 | 发布 | 下载 |
 | --- | --- | --- | --- | --- | --- |
-| 天悦B系统工程软件 | v0.9.3.7 | 语音提示新版固件专用 | 65.3 MB | 2026-08-12 | [下载](https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-0.9.3.7/ty-bsystem-0.9.3.7.zip) |
-| 天悦B系统工程软件 | v0.9.1.3 | 旧固件 · 专业版上位机 | 63.9 MB | 2025-02-26 | [下载](https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-0.9.1.3/ty-bsystem-0.9.1.3.zip) |
-| 天悦B系统工程软件 · 客户版 | v1.0.0.4 | 旧版本上位机 · 客户长期使用 | 63.9 MB | 2023-11-02 | [下载](https://github.com/xqcxie/tianyue/releases/download/ty-bsystem-client-1.0.0.4/ty-bsystem-client-1.0.0.4.zip) |
-| HA702 工程软件 | v0.0.7.8 | HA702 芯片项目 | 82.3 MB | 2026-07-15 | [下载](https://github.com/xqcxie/tianyue/releases/download/ha702-0.0.7.8/ha702-0.0.7.8.zip) |
-| HA3950 工程软件 | v0.0.4.4 | HA3950 芯片项目 | 21.7 MB | 2026-06-11 | [下载](https://github.com/xqcxie/tianyue/releases/download/ha3950-0.0.4.4/ha3950-0.0.4.4.zip) |
+| 天悦B系统工程软件 | v0.9.3.7 | 语音提示新版固件专用 | 65.3 MB | 2026-08-12 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-0.9.3.7/setup.zip) |
+| 天悦B系统工程软件 | v0.9.1.3 | 旧固件 · 专业版上位机 | 63.9 MB | 2025-02-26 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-0.9.1.3/setup.zip) |
+| 天悦B系统工程软件 · 客户版 | v1.0.0.4 | 旧版本上位机 · 客户长期使用 | 63.9 MB | 2023-11-02 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ty-bsystem-client-1.0.0.4/setup.zip) |
+| HA702 工程软件 | v0.0.7.8 | HA702 芯片项目 | 82.3 MB | 2026-07-15 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ha702-0.0.7.8/setup.zip) |
+| HA3950 工程软件 | v0.0.4.4 | HA3950 芯片项目 | 21.7 MB | 2026-06-11 | [下载](https://gitee.com/hearingaid/tianyue/releases/download/ha3950-0.0.4.4/setup.zip) |
 
 点击直接下载压缩包，不跳转、不注册。
 
